@@ -1,0 +1,24 @@
+spec/cloudflare/rails_spec.rb
+  s_9e043644f0fd3a::t_8c82e70261f6f2 90-93,95-99,109-135
+  s_9e043644f0fd3a::t_fb7bfb35c8d3c3 94,100-108
+CHANGELOG.md
+  s_9e043644f0fd3a::t_178b742670a19f 8-11
+lib/cloudflare_rails/importer.rb
+  s_9e043644f0fd3a::t_e89c6fbac15352 62,70,72-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "562196c4996e9a232cb6234f7ba07881ca1d7a32",
+  "prompts": {},
+  "sessions": {
+    "s_9e043644f0fd3a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9d039026-be65-4fd3-b956-3b6007ebc21a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "mhenrixon <mikael@mhenrixon.com>"
+    }
+  }
+}
